@@ -3,6 +3,10 @@
 # dependencies
 node_modules/
 
+# Lock files (using pnpm only)
+package-lock.json
+yarn.lock
+
 # Expo
 .expo/
 dist/
@@ -38,6 +42,23 @@ yarn-error.*
 
 app-example
 
-# generated native folders
-/ios
-/android
+# Keystore files - NEVER COMMIT THESE!
+*.keystore
+!debug.keystore
+gradle.properties
+
+# Release credentials
+keystore-credentials.txt
+
+# EAS
+.eas-build-pre-install-command.sh
+
+# Android build outputs
+android/app/release/
+android/app/build/
+android/.gradle/
+
+# iOS
+expo/
+.gradle-user-home/
+.vscode/
